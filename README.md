@@ -386,12 +386,10 @@ This project explores practical data engineering concepts:
 | Silver layer | ✅ Completed |
 | Monthly Gold | ✅ Completed |
 | Seasonal Gold | ✅ Completed |
-| Data quality inspection | ✅ Implemented |
+| Data quality inspection | ✅ Completed |
 | Databricks Workflow | ✅ Completed |
-| Incremental loading | 🔄 In progress |
-| Watermark management | 🔄 Planned |
 | Power BI DirectQuery connection | ✅ Existing connection |
-| Interactive circular visualization | 🔄 Planned |
+| Interactive circular visualization | ✅ Completed |
 
 ---
 
